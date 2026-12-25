@@ -1,0 +1,159 @@
+/* SpaceHost x OpenCode Design Tokens
+ * Achromatic 11-step neutral scale + SpaceHost Cyan (#1b97bb) & Deep Navy (#0a2540) touches
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* 11-step neutral scale (OpenCode-style) */
+  --grey-1: #fbfbfb;
+  --grey-2: #ffffff;
+  --grey-3: #f5f5f5;
+  --grey-4: #eeeeee;
+  --grey-5: #e0e0e0;
+  --grey-6: #d2d2d2;
+  --grey-7: #888888;
+  --grey-8: #6b6b6b;
+  --grey-9: #525252;
+  --grey-10: #2e2e2e;
+  --grey-11: #161616;
+
+  /* SpaceHost brand accents (extracted from official logo.png) */
+  --brand: #1b97bb;
+  --brand-hover: #157f9e;
+  --brand-strong: #0e6f8c;
+  --brand-navy: #0a2540;
+  --brand-tint: rgba(27, 151, 187, 0.09);
+  --brand-tint-strong: rgba(27, 151, 187, 0.16);
+  --brand-border: rgba(27, 151, 187, 0.35);
+
+  /* Semantic surfaces */
+  --bg: var(--grey-1);
+  --bg-elevated: var(--grey-2);
+  --bg-weak: var(--grey-3);
+  --bg-weaker: var(--grey-4);
+  --bg-strong: var(--brand-navy);
+  --bg-strong-hover: #133558;
+  --bg-ink: var(--grey-11);
+
+  /* Fixed-dark console band (subtle SpaceHost navy-charcoal) */
+  --console-bg: #0e1319;
+  --console-surface: #141b23;
+  --console-elevated: #1a232e;
+  --console-border: #25313f;
+  --console-border-strong: #344557;
+  --console-text: #f3f6f8;
+  --console-text-muted: #9eb0c0;
+  --console-text-faint: #677b8e;
+  --console-accent: #38b8dc;
+
+  /* Semantic typography */
+  --text-strong: var(--grey-11);
+  --text: var(--grey-9);
+  --text-weak: var(--grey-8);
+  --text-faint: var(--grey-7);
+  --text-inverted: #ffffff;
+
+  /* Borders */
+  --border: var(--grey-5);
+  --border-strong: var(--grey-6);
+
+  /* Links & status */
+  --link: var(--brand-strong);
+  --link-hover: var(--brand-navy);
+  --status-ok: #1d8a45;
+  --status-ok-tint: rgba(29, 138, 69, 0.1);
+  --status-warn: #c47a00;
+  --status-warn-tint: rgba(235, 152, 10, 0.12);
+  --status-err: #c92525;
+  --status-err-tint: rgba(219, 36, 36, 0.1);
+
+  /* Typography */
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --fs-display: clamp(1.6rem, 3.6vw, 3.25rem);
+  --fs-h1: clamp(1.625rem, 1.45rem + 0.5vw, 2rem);
+  --fs-h2: 1.125rem;
+  --fs-h3: 1rem;
+  --fs-lead: 1.0625rem;
+  --fs-body: 0.9375rem;
+  --fs-ui: 0.875rem;
+  --fs-meta: 0.8125rem;
+  --fs-micro: 0.75rem;
+  --fs-2xs: 0.6875rem;
+
+  /* Layout & geometry */
+  --sidebar-width: 14.75rem;
+  --topbar-height: 3.5rem;
+  --gutter: 1rem;
+  --edge: 1.5rem;
+  --page-max: 90rem;
+  --measure: 40rem;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+
+  --shadow-popover: 0 0 0 1px rgba(10, 37, 64, 0.08), 0 4px 14px -4px rgba(10, 37, 64, 0.12);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --dur-fast: 140ms;
+  --dur-med: 220ms;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --grey-1: #0b0d10;
+  --grey-2: #12161b;
+  --grey-3: #171c22;
+  --grey-4: #1f262f;
+  --grey-5: #262f3a;
+  --grey-6: #394555;
+  --grey-7: #6d7b8c;
+  --grey-8: #909fae;
+  --grey-9: #b4c0cc;
+  --grey-10: #dce3ea;
+  --grey-11: #f5f7f9;
+
+  --brand: #38b8dc;
+  --brand-hover: #5ac8e6;
+  --brand-strong: #38b8dc;
+  --brand-tint: rgba(56, 184, 220, 0.12);
+  --brand-tint-strong: rgba(56, 184, 220, 0.2);
+  --brand-border: rgba(56, 184, 220, 0.38);
+
+  --bg: var(--grey-1);
+  --bg-elevated: var(--grey-2);
+  --bg-weak: var(--grey-3);
+  --bg-weaker: var(--grey-4);
+  --bg-strong: var(--grey-11);
+  --bg-strong-hover: #ffffff;
+  --bg-ink: var(--grey-11);
+
+  --console-bg: #070a0d;
+  --console-surface: #0f141a;
+  --console-elevated: #161d26;
+  --console-border: #232d38;
+  --console-border-strong: #32404f;
+
+  --text-strong: var(--grey-11);
+  --text: var(--grey-9);
+  --text-weak: var(--grey-8);
+  --text-faint: var(--grey-7);
+  --text-inverted: #0a1420;
+
+  --border: var(--grey-5);
+  --border-strong: var(--grey-6);
+
+  --link: #38b8dc;
+  --link-hover: #7ad3ec;
+  --status-ok: #54d483;
+  --status-ok-tint: rgba(84, 212, 131, 0.12);
+  --status-warn: #f4b434;
+  --status-warn-tint: rgba(244, 180, 52, 0.14);
+  --status-err: #f06565;
+  --status-err-tint: rgba(240, 101, 101, 0.14);
+
+  --shadow-popover: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 8px 24px -6px rgba(0, 0, 0, 0.6);
+}
